@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "953565878370",
+    "project_id": "catbaloganonlinemarket-7ce40",
+    "storage_bucket": "catbaloganonlinemarket-7ce40.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:953565878370:android:82f7d90f50ff06f08f593b",
+        "android_client_info": {
+          "package_name": "catbaloganonlinemarket.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0oLUuJc2r6BcbbVH3wddLudm52ytK_KE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:953565878370:android:d4d082a28bb5cbf18f593b",
+        "android_client_info": {
+          "package_name": "com.example.catbalogan_online_market"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0oLUuJc2r6BcbbVH3wddLudm52ytK_KE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
